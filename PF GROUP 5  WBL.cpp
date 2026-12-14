@@ -1,7 +1,6 @@
 //PROJECT : BANKING MANAGEMENT SYSTEM  
 //TITLE : WAHAB BANK LIMITED
 //THIS PROGRAM SHOWS A C++ banking system designed to simulate basic banking operations.
-//GROUP MEMBERS : ROMEZA RAFAQAT , HAMZA KAZMI , MALIK WAHAB , TAUHEED FAISAL 
 
 #include <iostream>  
 #include <fstream>   
