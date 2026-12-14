@@ -1,0 +1,10 @@
+========== ACCOUNT DETAILS ==========
+Account Number: 1005
+Customer Name: ROMEZA RAFAQAT
+PIN: 12
+Balance: 10000
+
+========== TRANSACTION HISTORY ==========
+History Count: 2
+Account Created
+Received: Rs. 5000.000000 from Account 1004

@@ -1,0 +1,12 @@
+========== ACCOUNT DETAILS ==========
+Account Number: 1004
+Customer Name: Hamza kazmi
+PIN: 123
+Balance: 10000
+
+========== TRANSACTION HISTORY ==========
+History Count: 4
+Account Created
+Deposited: Rs. 10000.000000
+Withdrawn: Rs. 5000.000000
+Transferred: Rs. 5000.000000 to Account 1005
